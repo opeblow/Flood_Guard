@@ -4,7 +4,7 @@ from pathlib import Path
 
 @dataclass
 class DataConfig:
-    raw_data_path: Path = Path("data/flood_dataset_classification.csv")
+    raw_data_path = r"C:\Users\user\Documents\flood risk\data\flood_dataset_classification.csv"
     processed_data_path: Path = Path("data/processed")
     test_size: float = 0.2
     random_state: int = 42
