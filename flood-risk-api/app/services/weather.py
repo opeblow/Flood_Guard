@@ -2,13 +2,13 @@ import httpx
 from typing import Optional
 from datetime import datetime
 import asyncio
-
+from loguru import logger
 from app.core.config import get_settings
 from app.schemas.flood import WeatherData, LocationInput
 from app.core.logging import setup_logging
 
 
-logger = setup_logging("weather_service")
+setup_logging("INFO")
 
 
 class WeatherService:

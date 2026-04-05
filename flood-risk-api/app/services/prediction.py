@@ -8,9 +8,9 @@ from datetime import datetime
 from app.core.config import get_settings
 from app.schemas.flood import WeatherData, FloodRiskPrediction, FloodRiskLevel
 from app.core.logging import setup_logging
+from loguru import logger
 
-
-logger = setup_logging("prediction_service")
+setup_logging("INFO")
 
 
 class FloodRiskModel:

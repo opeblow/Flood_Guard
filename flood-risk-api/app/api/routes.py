@@ -13,9 +13,9 @@ from app.services.weather import weather_service, WeatherAPIError
 from app.services.prediction import flood_model, PredictionServiceError
 from app.core.config import get_settings
 from app.core.logging import setup_logging
+from loguru import logger
 
-
-logger = setup_logging("api_routes")
+setup_logging("INFO")
 router = APIRouter()
 settings = get_settings()
 

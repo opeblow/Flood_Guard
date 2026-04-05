@@ -9,12 +9,13 @@ from app.core.logging import setup_logging
 
 
 settings = get_settings()
-setup_logging(settings.log_level)
+setup_logging("INFO")
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    logger = setup_logging("startup")
+    from loguru import logger
+   
     logger.info("Starting Flood Risk Prediction API")
     
     model_loaded = flood_model.load()
