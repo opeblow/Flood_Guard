@@ -250,6 +250,13 @@ LOG_LEVEL=INFO
 VITE_API_URL=http://localhost:8000/api/v1
 ```
 
+## Deployment & Model Integration
+This project bridges **Geomatics Engineering** with **AI**.The API is decoupled from the ML training environment to ensure portability.
+### Model Synchronization
+Whenever the model is retrained in  the 'flood-risk-ml' module,use the provided sync script to update the API's brain:
+'''bash
+python sync_model.py
+
 ## Model Details
 
 ### Neural Network Architecture
